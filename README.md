@@ -298,6 +298,7 @@ Right now `nvim-paredit` has built-in support for:
 - `fennel` *
 - `scheme` *
 - `commonlisp` *
+- `racket` *
 
 > [!NOTE]
 >
